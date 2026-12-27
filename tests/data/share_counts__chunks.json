@@ -1,0 +1,17 @@
+[
+  {
+    "chunk_id": "shares_2026-06-30",
+    "chunk_content": "On June 30, 2026, Hyperliquid Strategies had 200,550,458 common shares outstanding.",
+    "labels": ["finance", "temporal"]
+  },
+  {
+    "chunk_id": "shares_2026-09-30",
+    "chunk_content": "On September 30, 2026, Hyperliquid Strategies had 272,478,097 common shares outstanding.",
+    "labels": ["finance", "temporal"]
+  },
+  {
+    "chunk_id": "shares_2026-11-04",
+    "chunk_content": "On November 4, 2026, Hyperliquid Strategies had 277,008,716 common shares outstanding.",
+    "labels": ["finance", "temporal"]
+  }
+]

@@ -74,6 +74,14 @@ A hands-on workshop for building Retrieval-Augmented Generation (RAG) systems, p
 | Exercise 1 | Simple word-overlap retrieval | `uv run pytest step1_retrieval/exercise_1/test_retrieval.py` |
 | Exercise 2 | Embedding-based retrieval | `uv run pytest step1_retrieval/exercise_2/test_retrieval.py` |
 
+#### Optional exercise: Which date did you retrieve?
+
+The `share_counts` dataset uses three dates from the cover page and balance sheet of
+[one quarterly filing](https://www.sec.gov/Archives/edgar/data/2078856/000119312526450174/purr-20260930.htm).
+In a copy of the Exercise 1 test, change both occurrences of `student_tech` to
+`share_counts`. Try `top_k=3`, then `top_k=1`. The two questions differ only in
+their dates. Can your retriever rank the right share count first for both?
+
 ### Step 2: Generation
 
 | Exercise | Description | Command |
