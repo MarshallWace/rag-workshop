@@ -1,0 +1,14 @@
+[
+  {
+    "query": "How many common shares did Hyperliquid Strategies have outstanding on September 30, 2026?",
+    "expected_chunk_ids": ["shares_2026-09-30"],
+    "expected_chunks": ["On September 30, 2026, Hyperliquid Strategies had 272,478,097 common shares outstanding."],
+    "labels": ["finance", "temporal"]
+  },
+  {
+    "query": "How many common shares did Hyperliquid Strategies have outstanding on November 4, 2026?",
+    "expected_chunk_ids": ["shares_2026-11-04"],
+    "expected_chunks": ["On November 4, 2026, Hyperliquid Strategies had 277,008,716 common shares outstanding."],
+    "labels": ["finance", "temporal"]
+  }
+]
